@@ -48,13 +48,15 @@ USBX               | [Go to repository](https://github.com/STMicroelectronics/st
 
 ### Part Drivers
 
-Software component      | Repository
------------------------ | -----------
-Button Part Drivers     | [Go to repository](https://github.com/STMicroelectronics/stm32-button-part-drivers)
-LAN8742 Part Drivers    | [Go to repository](https://github.com/STMicroelectronics/stm32-lan8742-part-drivers)
-LED Part Drivers        | [Go to repository](https://github.com/STMicroelectronics/stm32-led-part-drivers)
-W25N01GVXX Part Drivers | [Go to repository](https://github.com/STMicroelectronics/stm32-w25n01gvxx-part-drivers)
-W25Q128J Part Drivers   | [Go to repository](https://github.com/STMicroelectronics/stm32-w25q128j-part-drivers)
+Software component          | Repository
+-----------------------     | -----------
+Button Part Drivers         | [Go to repository](https://github.com/STMicroelectronics/stm32-button-part-drivers)
+IS25LP032D Part Drivers     | [Go to repository](https://github.com/STMicroelectronics/stm32-is25lp032d-part-drivers)
+LAN8742 Part Drivers        | [Go to repository](https://github.com/STMicroelectronics/stm32-lan8742-part-drivers)
+LED Part Drivers            | [Go to repository](https://github.com/STMicroelectronics/stm32-led-part-drivers)
+Potentiometer Part Drivers  | [Go to repository](https://github.com/STMicroelectronics/potentiometer-part-drivers)
+W25N01GVXX Part Drivers     | [Go to repository](https://github.com/STMicroelectronics/stm32-w25n01gvxx-part-drivers)
+W25Q128J Part Drivers       | [Go to repository](https://github.com/STMicroelectronics/stm32-w25q128j-part-drivers)
 
 ### Utilities
 
